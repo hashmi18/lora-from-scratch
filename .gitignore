@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Base models, heavy checkpoints, and datasets
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.gguf
+checkpoints/
+results/
+logs/
+wandb/
+data/
+datasets/
+models/
+
+# Environment variables & OS clutter
+.env
+.DS_Store
+Thumbs.db
